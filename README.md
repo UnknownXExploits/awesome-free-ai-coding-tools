@@ -33,6 +33,7 @@ A curated list of the best **100% Free** and **Ad-supported / Freemium** AI codi
 | **GitHub Copilot** | $10-$19 / mo | ✅ Yes | ⚠️ Partial | Inline completion | Traditional autocompletion |
 | **Windsurf** | Freemium | ❌ (Free tier) | ✅ Yes | Cascade flow | Flow-based coding |
 | **Roo Code (VS Code)** | BYOK (Pay API) | ❌ No | ✅ Yes | Local prompts | Developers with existing API credits |
+|**[Seb AI](https://sebaioffical.lovable.app)**|Freemium (free S1Mini, S1, S1Pro, S2, Coder, S3; premium S4, S4.1)|—|—|Web chat|Chat and coding assistance|
 
 ---
 
